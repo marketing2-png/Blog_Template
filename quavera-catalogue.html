@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QUAVERA SPORTS | Premium Tracksuit Manufacturers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN (Required for your utility classes) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        :root {
+            --primary-color: #ff6a00;
+            --secondary-color: #111;
+            --light-bg: #f9f9f9;
+            --text-dark: #333;
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            background: rgba(0,0,0,0.95);
+            padding: 10px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav img { 
+            height: 50px; 
+            width: 50px; 
+            object-fit: contain;
+            border-radius: 5px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 14px;
+            transition: var(--transition);
+            margin-left: 20px;
+        }
+        .nav-links a:hover { color: var(--primary-color); }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 70vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .btn-cta {
+            background: var(--primary-color);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 50px;
+            transition: var(--transition);
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .btn-cta:hover {
+            background: #e55a00;
+            transform: scale(1.05);
+        }
+
+        /* Table Styling */
+        .product-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        .product-table th {
+            background-color: #f8fafc;
+            padding: 12px;
+            text-align: left;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        .product-table td {
+            padding: 15px 12px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#" class="flex items-center text-white font-bold text-xl">
+            <img src="file:///C:/Users/Pakistan/Downloads/Logo-removebg-preview%20(1).png" alt="Logo" class="mr-3">
+            QUAVERA SPORTS
+        </a>
+        <div class="nav-links">
+            <a href="#profile">Profile</a>
+            <a href="#catalogue">Catalogue</a>
+            <a href="#compliance">Compliance</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-4 uppercase">Premium Tracksuits</h1>
+        <p class="text-xl mb-8 tracking-widest">Global Manufacturers & Exporters</p>
+        <a href="#catalogue" class="btn-cta">View Collection</a>
+    </header>
+
+    <!-- PAGE 2: COMPANY PROFILE -->
+    <section id="profile" class="py-20 bg-slate-50 px-6 lg:px-32">
+        <h2 class="text-3xl font-bold text-slate-800 border-b-4 border-orange-500 inline-block pb-2 mb-12">Company Profile</h2>
+        <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    QUAVERA SPORTS is a leading manufacturer specializing in high-performance athletic wear by Mr.Daim Khokhar . With over a decade of experience, our factory combines traditional craftsmanship with modern technology to deliver premium tracksuits to global brands.
+                </p>
+                <h3 class="font-bold text-lg mb-2 text-orange-600">Export Capacity</h3>
+                <p class="text-gray-600 mb-6">50,000 sets per month | Exporting to Europe, USA, and UAE.</p>
+                <div class="space-y-2">
+                    <p><strong>Certifications:</strong> OEKO-TEX Standard 100, ISO 9001:2015</p>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-orange-500">
+                <h3 class="font-bold text-xl mb-4">Contact Information</h3>
+                <p class="mb-3 flex items-center"><i class="fas fa-envelope mr-3 text-orange-500"></i> info@quaverasports.com</p>
+                <p class="mb-3 flex items-center"><i class="fas fa-phone mr-3 text-orange-500"></i> +92 3129909861</p>
+                <p class="mb-3 flex items-center"><i class="fas fa-globe mr-3 text-orange-500"></i> www.quaverasports.com</p>
+                <p class="mb-3 flex items-center"><i class="fas fa-map-marker-alt mr-3 text-orange-500"></i> Sialkot, Pakistan</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE 3: PRODUCT CATALOGUE -->
+    <section id="catalogue" class="py-20 bg-white px-6 lg:px-32">
+        <h2 class="text-3xl font-bold text-slate-800 mb-12">Product Catalogue</h2>
+        <div class="overflow-x-auto">
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>Code</th>
+                        <th>Front View</th>
+                        <th>Back View</th>
+                        <th>Fabric Specs</th>
+                        <th>Sizes</th>
+                        <th>Colors</th>
+                        <th>MOQ</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="font-bold">QS-2025-01</td>
+                        <td><img src="file:///C:/Daim%20Prvt/WhatsApp%20Image%202026-01-06%20at%204.58.50%20PM.jpeg" class="rounded shadow-sm"></td>
+                        <td><img src="file:///C:/Daim%20Prvt/WhatsApp%20Image%202026-01-06%20at%204.58.48%20PM.jpeg" class="rounded shadow-sm"></td>
+                        <td class="text-sm">80% Cotton, 20% Polyester Fleece (300 GSM)</td>
+                        <td class="text-sm">S to XXL</td>
+                        <td class="text-sm">Grey,Navy, Black, Maroon</td>
+                        <td class="font-semibold text-orange-600">500 Pcs</td>
+                    </tr>
+                    <tr>
+                        <td class="font-bold">QS-2025-02</td>
+                        <td><img src="file:///C:/Daim%20Prvt/WhatsApp%20Image%202026-01-07%20at%203.03.42%20PM.jpeg" class="rounded shadow-sm"></td>
+                        <td><img src="file:///C:/Daim%20Prvt/WhatsApp%20Image%202026-01-07%20at%203.04.25%20PM.jpeg" class="rounded shadow-sm"></td>
+                        <td class="text-sm">100% Interlock Polyester (Dry-Fit)</td>
+                        <td class="text-sm">S to XXL</td>
+                        <td class="text-sm">Black, Neon, White, Royal Blue</td>
+                        <td class="font-semibold text-orange-600">1000 Pcs</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- PAGE 4: COMPLIANCE -->
+    <section id="compliance" class="bg-slate-900 text-white py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-orange-400 text-center">Compliance & Quality Control</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="border border-slate-700 p-6 rounded-lg text-center hover:bg-slate-800 transition">
+                    <i class="fas fa-check-circle text-orange-500 text-3xl mb-4"></i>
+                    <h3 class="font-bold text-xl">OEKO-TEX</h3>
+                    <p class="text-xs text-slate-400 mt-2">Chemical-free fabrics for skin safety.</p>
+                </div>
+                <div class="border border-slate-700 p-6 rounded-lg text-center hover:bg-slate-800 transition">
+                    <i class="fas fa-shield-alt text-orange-500 text-3xl mb-4"></i>
+                    <h3 class="font-bold text-xl">ISO 9001</h3>
+                    <p class="text-xs text-slate-400 mt-2">Rigid Quality Management Systems.</p>
+                </div>
+                <div class="border border-slate-700 p-6 rounded-lg text-center hover:bg-slate-800 transition">
+                    <i class="fas fa-leaf text-orange-500 text-3xl mb-4"></i>
+                    <h3 class="font-bold text-xl">REACH</h3>
+                    <p class="text-xs text-slate-400 mt-2">Full compliance with EU Standards.</p>
+                </div>
+            </div>
+            <div class="mt-12 bg-slate-800 p-8 rounded-xl">
+                <h3 class="font-bold mb-4 text-orange-400">Care & Washing Instructions</h3>
+                <ul class="text-sm text-slate-300 space-y-2 list-disc ml-6">
+                    <li>Machine wash cold (30°C) with like colors.</li>
+                    <li>Do not bleach / Tumble dry low to preserve elasticity.</li>
+                    <li>Iron on reverse side to protect logos and prints.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE 5: PACKAGING & DELIVERY -->
+    <section class="py-20 bg-white px-6 lg:px-32">
+        <h2 class="text-3xl font-bold text-slate-800 mb-12">Logistics & Packaging</h2>
+        <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <h3 class="font-bold text-xl mb-6 text-orange-600">Standard Packaging</h3>
+                <ul class="space-y-4 text-gray-700">
+                    <li class="flex items-start"><i class="fas fa-box-open mt-1 mr-3 text-gray-400"></i> Single piece in a premium Polybag with Silica gel.</li>
+                    <li class="flex items-start"><i class="fas fa-box-open mt-1 mr-3 text-gray-400"></i> 24 - 48 pieces per Master Carton (approx 15kg).</li>
+                    <li class="flex items-start"><i class="fas fa-box-open mt-1 mr-3 text-gray-400"></i> Custom branding and retail-ready hangtags available.</li>
+                </ul>
+            </div>
+            <div class="bg-orange-50 p-8 rounded-xl border-l-8 border-orange-500 shadow-sm">
+                <h3 class="font-bold text-xl mb-4">Shipping Terms</h3>
+                <ul class="space-y-3 font-medium text-slate-700">
+                    <li><i class="fas fa-ship mr-2"></i> FOB (Free On Board)</li>
+                    <li><i class="fas fa-plane mr-2"></i> CIF (Cost, Insurance & Freight)</li>
+                    <li><i class="fas fa-truck mr-2"></i> EXW (Ex-Works)</li>
+                </ul>
+                <div class="mt-6 pt-6 border-t border-orange-200">
+                    <p class="text-sm text-gray-600 italic">Standard Lead Time: 30-45 days after sample approval and deposit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE 6: ORDER & CONTACT -->
+    <section id="contact" class="bg-slate-100 py-20 text-center px-6">
+        <h2 class="text-4xl font-extrabold mb-4">Get a Quote</h2>
+        <p class="mb-12 text-gray-600 max-w-2xl mx-auto">Contact our export department for bulk pricing, customized samples, and fabric consultations.</p>
+        
+        <div class="flex flex-col md:flex-row justify-center items-center gap-12">
+            <div class="text-left space-y-4">
+                <p class="text-xl">
+                    <i class="fab fa-whatsapp text-green-500 text-2xl mr-2"></i> 
+                    <strong>WhatsApp:</strong> +92 3129909861
+                </p>
+                <p class="text-xl">
+                    <i class="fas fa-envelope text-orange-500 text-2xl mr-2"></i> 
+                    <strong>Sales:</strong> sales@quaverasports.com
+                </p>
+            </div>
+            <div class="bg-white p-6 shadow-2xl rounded-xl border border-gray-200">
+                <img src="file:///C:/Daim%20Prvt/WhatsApp%20Image%202026-01-07%20at%203.10.06%20PM.jpeg" alt="QR Code" class="mx-auto">
+                <p class="text-[10px] mt-4 text-gray-400 uppercase font-bold">Scan to contact via WhatsApp</p>
+            </div>
+        </div>
+        
+        <footer class="mt-20 text-gray-500 text-sm">
+            © 2025 QUAVERA SPORTS | All Rights Reserved.
+        </footer>
+    </section>
+
+</body>
+</html>
